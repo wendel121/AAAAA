@@ -1,0 +1,22 @@
+algoritmo "Estrutura de Decisão"
+
+var
+  nota, media: inteiro
+
+inicio 
+  escreval("---teste de condição composto---")
+  escreva("digite sua nota")
+  leia(media)
+
+  se (media >=7) entao
+    escreval("aprovado nego fei")
+  senao
+    se (media>=5)entao
+      escreval("em recuperação")
+    senao
+      escreval("reprovado")
+    fimse
+  fimse
+
+  escreva()
+fimalgoritmo 
